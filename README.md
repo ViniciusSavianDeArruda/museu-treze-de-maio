@@ -38,7 +38,8 @@ museu-treze-de-maio/
 ├── README.md                              ← este arquivo
 ├── docs/
 │   ├── requirements.md                    ← requisitos funcionais, não funcionais e regras de negócio
-│   └── ERS_RelatorioFinal_ModuloNoticias.pdf  ← relatório final (ERS, casos de uso, modelos do banco)
+│   ├── ERS_RelatorioFinal_ModuloNoticias.pdf  ← relatório final (ERS, casos de uso, modelos do banco)
+│   └── Museu_Treze_de_Maio_Apresentacao.pptx  ← slides da apresentação
 ├── diagramas/
 │   ├── casos-de-uso.png                   ← diagrama de casos de uso
 │   ├── modelo-conceitual.png              ← modelo conceitual (DER)
@@ -219,6 +220,7 @@ feed-museu-treze-maio/src/main/
 
 - [Requisitos do sistema](docs/requirements.md): perfis, regras de negócio, requisitos funcionais e não funcionais
 - [Relatório final (PDF)](docs/ERS_RelatorioFinal_ModuloNoticias.pdf): ERS completa, casos de uso, modelos do banco, atividades da equipe e conclusões
+- [Apresentação (PowerPoint)](docs/Museu_Treze_de_Maio_Apresentacao.pptx): slides usados na apresentação do trabalho
 - [Diagrama de casos de uso](diagramas/casos-de-uso.png)
 - [Modelo conceitual do banco (DER)](diagramas/modelo-conceitual.png)
 - [Modelo lógico do banco](diagramas/modelo-logico.png)
